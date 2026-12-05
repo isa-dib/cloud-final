@@ -1,0 +1,19 @@
+{
+  "name": "api-financas",
+  "version": "1.0.0",
+  "description": "API REST de receitas e despesas pessoais com Firestore e Google Gemini, publicada no Cloud Run",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "modelos": "node listar-modelos.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.11.0",
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1"
+  }
+}
